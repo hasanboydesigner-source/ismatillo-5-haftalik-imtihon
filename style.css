@@ -1,0 +1,40 @@
+@import url(https://fonts.googleapis.com/css?family=Space+Grotesk:300,regular,500,600,700);
+* {
+  font-family: "space grotesk";
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+}
+header {
+  max-width: 1240px;
+  margin: 20px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header ul {
+  max-width: 1240px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+.catalog {
+  max-width: 1240px;
+  margin: 20px auto;
+}
+.catalog .title {
+  text-align: center;
+}
+.filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 50px 0;
+}
+header span {
+  font-weight: 600;
+  font-size: 30px;
+  font: bold;
+}
